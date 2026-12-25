@@ -26,9 +26,17 @@ Network use is limited to optional Open-Meteo weather.
 - `zlwatermarkcamera` — library
 - `sample` — toast callbacks + `GeocoderLocationLinePort` (no map SDK)
 
-JitPack:
-
 ```kotlin
+// settings.gradle.kts
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven { url = uri("https://jitpack.io") }
+    }
+}
+
+// module build.gradle.kts
 implementation("com.github.unthetc:zlcam-android:0.1.0")
 ```
 
