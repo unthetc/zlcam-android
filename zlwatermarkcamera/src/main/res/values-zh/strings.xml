@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zl_wm_title">水印相机</string>
+    <string name="zl_wm_tool_text">文字</string>
+    <string name="zl_wm_tool_location">地点</string>
+    <string name="zl_wm_tool_flip">翻转</string>
+    <string name="zl_wm_tool_skin">皮肤</string>
+    <string name="zl_wm_tool_logo">角标</string>
+    <string name="zl_wm_custom_title">自定义文案</string>
+    <string name="zl_wm_custom_hint">添加一行文字</string>
+    <string name="zl_wm_confirm">完成</string>
+    <string name="zl_wm_retake">重拍</string>
+    <string name="zl_wm_send_chat">发到聊天</string>
+    <string name="zl_wm_publish">发布动态</string>
+    <string name="zl_wm_save_album">保存到相册</string>
+    <string name="zl_wm_need_camera">需要相机权限才能拍照</string>
+    <string name="zl_wm_go_settings">去设置</string>
+    <string name="zl_wm_cancel">取消</string>
+    <string name="zl_wm_saved">已保存到相册</string>
+    <string name="zl_wm_save_failed">保存失败</string>
+    <string name="zl_wm_bake_failed">生成失败，请重试</string>
+    <string name="zl_wm_skin_a">经典</string>
+    <string name="zl_wm_skin_film">电影字幕</string>
+    <string name="zl_wm_skin_stamp">印章坐标</string>
+    <string name="zl_wm_skin_badge">双栏工牌</string>
+    <string name="zl_wm_locating">定位中…</string>
+    <string name="zl_wm_location_unavailable">未获取到位置，点「地点」重试</string>
+    <string name="zl_wm_coords_pending">坐标待定</string>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="zl_wm_title">Watermark Camera</string>
+    <string name="zl_wm_tool_text">Text</string>
+    <string name="zl_wm_tool_location">Location</string>
+    <string name="zl_wm_tool_flip">Flip</string>
+    <string name="zl_wm_tool_skin">Skin</string>
+    <string name="zl_wm_tool_logo">Logo</string>
+    <string name="zl_wm_custom_title">Caption</string>
+    <string name="zl_wm_custom_hint">Add a caption</string>
+    <string name="zl_wm_confirm">Done</string>
+    <string name="zl_wm_retake">Retake</string>
+    <string name="zl_wm_send_chat">Send to chat</string>
+    <string name="zl_wm_publish">Post</string>
+    <string name="zl_wm_save_album">Save to album</string>
+    <string name="zl_wm_need_camera">Camera permission is required</string>
+    <string name="zl_wm_go_settings">Open settings</string>
+    <string name="zl_wm_cancel">Cancel</string>
+    <string name="zl_wm_saved">Saved to album</string>
+    <string name="zl_wm_save_failed">Save failed</string>
+    <string name="zl_wm_bake_failed">Failed to create image</string>
+    <string name="zl_wm_skin_a">Classic</string>
+    <string name="zl_wm_skin_film">Cinema</string>
+    <string name="zl_wm_skin_stamp">Stamp</string>
+    <string name="zl_wm_skin_badge">Badge</string>
+    <string name="zl_wm_locating">Locating…</string>
+    <string name="zl_wm_location_unavailable">Location unavailable. Tap Location to retry</string>
+    <string name="zl_wm_coords_pending">Coordinates pending</string>
+</resources>
